@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Recent token speed",
+    "description": "Replaces the composer speed reading with the decode speed of the last two minutes instead of the whole-session average. The session average stays in the tooltip."
+  }
+}
