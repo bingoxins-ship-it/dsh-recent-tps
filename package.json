@@ -1,10 +1,14 @@
 {
   "name": "dsh-recent-tps",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "description": "Shows the recent decode speed in the composer statistics dock instead of the whole-session average.",
   "main": "lib/index.js",
+  "scripts": {
+    "test": "node test/client.test.mjs",
+    "backtest": "node test/backtest.mjs"
+  },
   "exports": {
     ".": "./lib/index.js",
     "./client": "./lib/client.js",
